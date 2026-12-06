@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "b3c1f6a2-5d7e-4a1b-9c3d-2f8e6a7d1c40",
+  "author": "",
+  "description": {"": "Adds a manual operation with setup notes (WCS, stock size, workholding)"},
+  "version": "1.6.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

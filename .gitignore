@@ -1,0 +1,4 @@
+.env
+_pycache__/
+.vscode/settings.json
+.vscode/launch.json
